@@ -1,5 +1,6 @@
 # Palette ⌘K — a command palette for SwiftUI, with a real fuzzy matcher
 
+[![CI](https://github.com/monsefknk/Palette/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Palette/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![macOS 14](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
 ![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen)
